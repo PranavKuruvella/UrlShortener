@@ -85,7 +85,7 @@ git submodule update --init --recursive
 
    ```env
    # Database
-   MONGO_URI=mongodb://localhost:27017/urlshortener
+   MONGO_URI=URI
 
    # Server
    PORT=3000
