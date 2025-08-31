@@ -49,7 +49,7 @@ A modern, full-stack URL shortener application built with React, Node.js, Expres
 Since this repository contains the frontend and backend as **git submodules**, use the following commands to clone the entire project including submodules:
 
 ```bash
-git clone --recurse-submodules https://github.com/your-username/your-repo-name.git
+git clone --recurse-submodules https://github.com/pranavkuruvella/urlshortener.git
 ````
 
 If you have already cloned without submodules, initialize and update them using:
